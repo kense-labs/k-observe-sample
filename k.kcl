@@ -1,6 +1,6 @@
 package {
     name = "observe_sample"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K0829 K 采样规则 (开发与运维 / 可观测性)"
